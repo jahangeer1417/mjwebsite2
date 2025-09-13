@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MJ Cheats</title>
+  <!-- Old Font (Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <style>
+    :root{--blue:#00cfff;--bg1:#050506;--bg2:#0f0f12}
+    *{box-sizing:border-box}
+    body{margin:0;padding:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#fff;overflow-x:hidden}
+
+    #tsparticles{position:fixed;inset:0;z-index:-2}
+
+    .hero{height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+    .hero h1{font-size:4.5rem;margin:0;color:#fff;
+      text-shadow:0 0 18px var(--blue),0 0 36px var(--blue),0 0 60px var(--blue)}
+    .hero p{margin-top:10px;font-size:1.2rem;color:#b3f5ff;
+      text-shadow:0 0 10px var(--blue),0 0 20px var(--blue)}
+
+    h2.section-title{text-align:center;color:#fff;
+      text-shadow:0 0 12px var(--blue),0 0 25px var(--blue);
+      margin-top:6px;font-weight:600}
+
+    .shop-section{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;padding:40px;max-width:1200px;margin:0 auto;position:relative;z-index:1}
+    .card{background:rgba(255,255,255,0.03);border-radius:14px;padding:20px;text-align:center;border:1px solid rgba(0,229,255,0.2);
+      transition:transform .28s ease,box-shadow .28s ease;display:flex;flex-direction:column;justify-content:space-between}
+    .card:hover{transform:translateY(-8px) scale(1.02);
+      box-shadow:0 8px 40px rgba(0,229,255,0.25),0 0 60px rgba(0,229,255,0.15)}
+    .card img{width:72px;margin:0 auto 12px auto;filter:drop-shadow(0 0 14px rgba(0,229,255,0.9))}
+    .card h3{margin:10px 0 6px 0;
+      text-shadow:0 0 12px var(--blue),0 0 24px var(--blue)}
+    .card p{color:#ddd;font-size:15px}
+
+    .buy{margin-top:12px;padding:10px 18px;border-radius:10px;border:0;cursor:pointer;width:150px;font-weight:700;
+      background:#041014;color:var(--blue);font-family:'Poppins',sans-serif;letter-spacing:0.8px;border:1px solid rgba(0,229,255,0.3);
+      box-shadow:0 0 8px rgba(0,229,255,0.25);transition:all .25s ease}
+    .buy:hover{background:linear-gradient(90deg,#00bfff,var(--blue));color:#fff;
+      box-shadow:0 6px 24px rgba(0,229,255,0.35),0 0 40px rgba(0,229,255,0.25);transform:scale(1.05)}
+
+    .about{padding:40px;text-align:center;max-width:900px;margin:0 auto;color:#ddd;
+      text-shadow:0 0 10px rgba(0,229,255,0.4)}
+    .about h4{margin:12px 0;color:#b3f5ff;text-shadow:0 0 8px var(--blue)}
+
+    footer{padding:30px;text-align:center;color:#bbb;
+      text-shadow:0 0 8px rgba(0,229,255,0.7)}
+
+    .music-label{position:fixed;right:20px;bottom:90px;color:#fff;font-weight:bold;
+      text-shadow:0 0 14px var(--blue),0 0 28px var(--blue);font-size:16px;font-family:'Poppins',sans-serif}
+    .music-btn{position:fixed;right:18px;bottom:25px;z-index:9999;background:var(--blue);border-radius:50%;width:60px;height:60px;border:0;color:#000;
+      font-size:22px;box-shadow:0 8px 30px rgba(0,229,255,0.3);cursor:pointer}
+
+    .cursor-dot{position:fixed;left:0;top:0;width:6px;height:6px;border-radius:50%;pointer-events:none;
+      transform:translate(-50%,-50%);z-index:10000;background:red;box-shadow:0 0 8px red}
+
+    @media(max-width:600px){.hero h1{font-size:2.4rem}}
+  </style>
+</head>
+<body>
+  <div id="tsparticles"></div>
+
+  <div class="hero">
+    <h1>MJ CHEATS</h1>
+    <p>(Developer : Jahangir)</p>
+  </div>
+
+  <h2 class="section-title">🛒 Online Shop</h2>
+  <div class="shop-section">
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/code.png" alt="Dev">
+      <h3>C# and C++ Developer</h3>
+      <p>Professional development services for custom panels, tools, and desktop apps.</p>
+      <div><button class="buy" onclick="openWhatsApp('C%23%20and%20C%2B%2B%20Developer')">Buy Now</button></div>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/laptop.png" alt="PC Panel">
+      <h3>PC Panel Available</h3>
+      <p>High quality PC panels with advanced UI, animations, and easy installer.</p>
+      <div><button class="buy" onclick="openWhatsApp('PC%20Panel%20Available')">Buy Now</button></div>
+    </div>
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/smartphone.png" alt="Mobile Panel">
+      <h3>Mobile Panel Available</h3>
+      <p>Custom mobile panels for Android with responsive layouts and smooth UX.</p>
+      <div><button class="buy" onclick="openWhatsApp('Mobile%20Panel%20Available')">Buy Now</button></div>
+    </div>
+    <div class="card">
+      <img id="cheatIcon" src="https://img.icons8.com/ios-filled/100/ffffff/hacker-male.png" alt="Hacker Icon">
+      <h3>All Types of Cheats Available</h3>
+      <p>Wide selection of tools and panels for multiple platforms. Contact for details.</p>
+      <div><button class="buy" onclick="openWhatsApp('All%20Types%20of%20Cheats%20Available')">Buy Now</button></div>
+    </div>
+  </div>
+
+  <!-- Updated About Section -->
+  <div class="about">
+    <h2>About MJ (Jahangir)</h2>
+    <h4>🎮 MJ is a Free Fire player and panel user.</h4>
+    <h4>📚 Jahangir studies in 9th class and is a topper.</h4>
+    <h4>💻 Passionate about coding and learning advanced techniques.</h4>
+  </div>
+
+  <footer>© MJ Cheats — Contact via WhatsApp</footer>
+
+  <iframe id="ytplayer" style="display:none" width="0" height="0"
+    src="https://www.youtube.com/embed/fa4MC_JPNJ4?enablejsapi=1&rel=0"
+    frameborder="0" allow="autoplay"></iframe>
+
+  <div class="music-label">MUSIC</div>
+  <button class="music-btn" id="musicBtn">▶</button>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <script>
+    const WA_NUMBER = '923496192913';
+    function openWhatsApp(item){
+      const text = encodeURIComponent('Hello MJ, I want to buy: ' + decodeURIComponent(item));
+      const url = 'https://wa.me/' + WA_NUMBER + '?text=' + text;
+      window.open(url,'_blank');
+    }
+
+    const icons = [
+      'https://img.icons8.com/ios-filled/100/ffffff/hacker-male.png',
+      'https://img.icons8.com/ios-filled/100/ffffff/game-controller.png',
+      'https://img.icons8.com/ios-filled/100/ffffff/virus.png',
+      'https://img.icons8.com/ios-filled/100/ffffff/lock.png',
+      'https://img.icons8.com/ios-filled/100/ffffff/technical-support.png'
+    ];
+    const cheatIcon=document.getElementById('cheatIcon');
+    if(cheatIcon) cheatIcon.src=icons[Math.floor(Math.random()*icons.length)];
+
+    let player;
+    function onYouTubeIframeAPIReady(){ player=new YT.Player('ytplayer'); }
+    var tag=document.createElement('script');
+    tag.src="https://www.youtube.com/iframe_api";document.body.appendChild(tag);
+
+    const musicBtn=document.getElementById('musicBtn'); let playing=false;
+    musicBtn.addEventListener('click',()=>{
+      if(!player) return;
+      if(!playing){ player.playVideo(); musicBtn.textContent='⏸'; }
+      else { player.pauseVideo(); musicBtn.textContent='▶'; }
+      playing=!playing;
+    });
+
+    tsParticles.load('tsparticles',{
+      fullScreen:{enable:true,zIndex:-2},
+      particles:{number:{value:100},color:{value:['#ffffff','#00cfff']},shape:{type:'circle'},
+        opacity:{value:0.7},size:{value:{min:1,max:4}},move:{enable:true,speed:1.2,outModes:{default:'out'}},
+        links:{enable:true,distance:150,color:'#00cfff',opacity:0.25,width:1}},
+      interactivity:{events:{onHover:{enable:true,mode:'grab'},onClick:{enable:true,mode:'push'}},
+        modes:{grab:{distance:160,links:{opacity:0.25}},push:{quantity:4}}},
+      detectRetina:true
+    });
+
+    const dot=document.getElementById('cursorDot');
+    let mx=window.innerWidth/2,my=window.innerHeight/2,dx=mx,dy=my;
+    window.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.display='block';});
+    window.addEventListener('mouseleave',()=>{dot.style.display='none';});
+    function animate(){dx+=(mx-dx)*0.18;dy+=(my-dy)*0.18;
+      dot.style.transform=`translate(${dx}px,${dy}px) translate(-50%,-50%)`;
+      requestAnimationFrame(animate);}
+    animate();
+  </script>
+</body>
+</html>
